@@ -1,1 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#0F2A4A"/><path d="M18 44V20h22M18 32h16" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="46" cy="42" r="5" fill="#3DB2FF"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFC1DC"/>
+      <stop offset="0.5" stop-color="#F472B6"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFE4F1"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="64" fill="url(#bg)"/>
+  <rect x="8" y="8" width="240" height="120" rx="64" fill="url(#shine)"/>
+  <!-- soft rising bars -->
+  <rect x="50"  y="152" width="36" height="54"  rx="18" fill="url(#bar)" opacity="0.7"/>
+  <rect x="100" y="122" width="36" height="84"  rx="18" fill="url(#bar)" opacity="0.85"/>
+  <rect x="150" y="96"  width="36" height="110" rx="18" fill="url(#bar)"/>
+  <!-- gentle trend curve ending in a heart -->
+  <path d="M48 132 C 80 120, 100 96, 128 100 S 160 82, 172 70" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+  <path d="M196 78 C 196 78, 172 62, 172 47 C 172 38, 179 32, 186 32 C 191 32, 194 35, 196 38 C 198 35, 201 32, 206 32 C 213 32, 220 38, 220 47 C 220 62, 196 78, 196 78 Z" fill="#FFFFFF"/>
+  <!-- sparkles -->
+  <path d="M64 56 L68 68 L80 72 L68 76 L64 88 L60 76 L48 72 L60 68 Z" fill="#FFFFFF" opacity="0.9"/>
+  <path d="M214 120 L216.5 127.5 L224 130 L216.5 132.5 L214 140 L211.5 132.5 L204 130 L211.5 127.5 Z" fill="#FFFFFF" opacity="0.85"/>
+</svg>
